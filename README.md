@@ -1,6 +1,6 @@
 # Static Page Template
 
-A starter for static sites built with Bun 1.5, TypeScript, Vite, and Tailwind CSS.
+A starter for static sites built with Bun 1.5, TypeScript, Vite, and Tailwind CSS. The example page is Node.js Fun, an introduction to Node.js for beginners.
 
 ## Local development
 
