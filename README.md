@@ -1,20 +1,23 @@
-# template-static-page
+# Static Page Template
 
-template for react component library
+A starter for static sites built with Bun 1.5, TypeScript, Vite, and Tailwind CSS.
 
-## QuickStart
+## Local development
+
+Install [Bun 1.5](https://bun.com/docs/installation), then run:
 
 ```sh
-yarn install
-npm start
-npm run build
+bun install
+bun run dev
 ```
 
-## support
+Open <http://localhost:5173/>. Edit `index.html` for the page content, `src/main.ts` for browser code, and `src/style.css` for styles.
 
-- babel/ES2015
-- react
-- postcss
-- rollup
-- yarn
-- storybook
+## Production build
+
+```sh
+bun run build
+bun run preview
+```
+
+The build checks TypeScript and writes the static site to `dist/`. Preview it at <http://localhost:4173/> or publish the contents of `dist/` to any static host.

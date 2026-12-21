@@ -1,0 +1,20 @@
+{
+  "name": "template-static-page",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "engines": {
+    "bun": "~1.5.0"
+  },
+  "scripts": {
+    "dev": "bun --bun vite",
+    "build": "bun --bun tsc && bun --bun vite build",
+    "preview": "bun --bun vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}
