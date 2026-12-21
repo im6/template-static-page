@@ -1,4 +1,4 @@
-# template-react-vanilla
+# template-static-page
 
 template for react component library
 
