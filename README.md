@@ -1,6 +1,13 @@
 # Static Page Template
 
-A starter for static sites built with Bun 1.5, TypeScript, Vite, and Tailwind CSS. The example page is Node.js Fun, an introduction to Node.js for beginners.
+A starter for static sites. The example page is Node.js Fun, an introduction to Node.js for beginners.
+
+## Tech stack
+
+- **Bun 1.5** for dependency installation and project scripts
+- **Vite** for the development server and production builds
+- **Tailwind CSS** for styling
+- **TypeScript** for browser code and type checking
 
 ## Local development
 
@@ -20,4 +27,4 @@ bun run build
 bun run preview
 ```
 
-The build checks TypeScript and writes the static site to `dist/`. Preview it at <http://localhost:4173/> or publish the contents of `dist/` to any static host.
+The build checks TypeScript and writes the static site to `dist/`. Preview it at <http://localhost:4173/>. To deploy, publish the full contents of `dist/`, including `assets/`, at your site's root.
