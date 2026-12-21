@@ -1,5 +1,3 @@
-import './style.css'
-
 const copyButton = document.querySelector<HTMLButtonElement>('#copy-command')
 const command = document.querySelector<HTMLElement>('#terminal-command')
 const copyStatus = document.querySelector<HTMLElement>('#copy-status')
