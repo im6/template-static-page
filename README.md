@@ -4,14 +4,14 @@ A starter for static sites. The example page is Node.js Fun, an introduction to 
 
 ## Tech stack
 
-- **Bun 1.5** for dependency installation and project scripts
+- **Bun** for dependency installation and project scripts
 - **Vite** for the development server and production builds
 - **Tailwind CSS** for styling
 - **TypeScript** for browser code and type checking
 
 ## Local development
 
-Install [Bun 1.5](https://bun.com/docs/installation), then run:
+Install [Bun](https://bun.com/docs/installation), then run:
 
 ```sh
 bun install

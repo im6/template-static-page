@@ -2,7 +2,7 @@
 
 ## Project layout
 
-This is a static site template built with Bun 1.5, Vite, Tailwind CSS, and TypeScript. The example page is Node.js Fun.
+This is a static site template built with Bun, Vite, Tailwind CSS, and TypeScript. The example page is Node.js Fun.
 
 - `index.html` contains the page content and metadata.
 - `src/main.ts` contains browser behavior.
